@@ -1,0 +1,15 @@
+{
+  "name": "nuonic",
+  "supportEmail": "support@nuonic.com.au",
+  "version": "0.0.1",
+  "items": [
+    {
+      "url": "nuonic/nuonic.html",
+      "category": "AddIns",
+      "menuName": {
+        "en": "Nuonic FTC"
+      },
+      "icon": "nuonic/images/icon.svg"
+    }
+  ]
+}
